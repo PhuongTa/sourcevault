@@ -1,0 +1,62 @@
+# Local AI / Agent / Bridge runtime & config (never track)
+.ai-bridge/
+.codex/
+.gemini/
+.claude/
+.cursor/
+.agent/
+
+# Dependencies & package manager caches
+node_modules/
+.pnp
+.pnp.js
+*.lock
+!package-lock.json
+
+# Build outputs & Chrome Extension packages
+dist/
+build/
+out/
+.vite/
+*.tsbuildinfo
+*.crx
+*.xpi
+*.zip
+
+# Secrets, certificates, private keys & local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.local
+*.local.*
+*credentials*.json
+*secrets*.json
+
+# Test coverage & reports
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
